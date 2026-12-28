@@ -28,7 +28,7 @@ import android.widget.Toast;
 
 public class MainActivity extends Activity {
     private String eingegebenePin = "";
-    private final String RICHTIGE_PIN = "1234";
+    private final String RICHTIGE_PIN = "2482011";
     private TextView pinAnzeige;
 
     @Override
